@@ -1,4 +1,4 @@
-# Rent A Car With Intent 🚗
+# Rent A Car With Intent 
 
 An Android car rental application 
 
