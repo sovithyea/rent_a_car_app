@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">assignment2</string>
+    <string name="car_image_cd">Car photo</string>
+
+    <!-- Buttons -->
+    <string name="rent">Rent</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <!-- Labels / formats -->
+    <string name="days">Days</string>
+    <string name="credits_left">Credits: %1$d</string>
+    <string name="km_format">%1$,d km</string>
+    <string name="credits_per_day">%1$d credits/day</string>
+    <string name="credits_total">Total: %1$d credits</string>
+    <string name="favourite">Favourite</string>
+    <string name="favourites_only">Favourites only</string>
+    <string name="sort">Sort</string>
+    <string name="search_hint">Search by name or model</string>
+    <string name="dark_mode">Dark</string>
+    <string name="fav_added">Added to favourites</string>
+    <string name="fav_removed">Removed from favourites</string>
+    <string name="no_results">No cars match</string>
+
+</resources>
